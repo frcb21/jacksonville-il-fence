@@ -10,7 +10,7 @@
       form is not connected yet (nothing is lost silently).
 ------------------------------------------------------------------- */
 window.SITE_CONFIG = {
-  FORM_ENDPOINT: "",
+  FORM_ENDPOINT: "https://formspree.io/f/mvkrvzkj",
 
   /* 2) TRACKING PHONE NUMBER (optional, add later)
         PHONE_TEL: digits only with country code, e.g. "+12175550100"
