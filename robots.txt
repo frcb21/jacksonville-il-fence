@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://frcb21.github.io/jacksonville-il-fence/sitemap.xml
